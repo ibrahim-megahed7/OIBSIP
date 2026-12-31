@@ -30,7 +30,7 @@ Both the k-means and the silhouette calculation are implemented in plain numpy i
 
 This is the same source file as Task 1. Task 1 works at the level of products and sales; this task works at the level of customers. They share a dataset and no analysis.
 
-**Where the data file is.** `../data/online_retail.csv` at the repo root, included. The README in Task 1 shows how to rebuild it from the original UCI file.
+**Where the data file is.** `../data/online_retail.csv` at the repo root. It is not in this repository: the file is 48 MB and GitHub's browser upload caps a single file at 25 MB. The README in Task 1 has the UCI link and the three lines to rebuild it from the original file.
 
 ## How to run it
 
