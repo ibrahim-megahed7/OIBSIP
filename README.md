@@ -19,7 +19,7 @@ OIBSIP/
 ├── README.md                                   <- this file
 ├── SUBMISSION_CHECKLIST.md                     <- what I still have to do to submit
 ├── data/
-│   └── online_retail.csv                       <- shared dataset for tasks 1 and 2
+│   └── online_retail.csv                       <- not in the repo, 48 MB; see Task 1 README
 ├── DataAnalytics-L1-EDARetailSales/
 │   ├── OIBSIP_DA_Task1_EDA_Retail_Sales_IbrahimMegahed.ipynb
 │   ├── README.md
@@ -53,7 +53,7 @@ Source: <https://archive.ics.uci.edu/dataset/352/online+retail>
 4,267 inspections dated January to March 2024. Public domain open data.
 Source: <https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5>
 
-The data files are included in this repo so every notebook runs without a download step. The README in each task folder shows how to rebuild the file from the original source.
+The Chicago data files are included in this repo. `data/online_retail.csv` is not: it is 48 MB and GitHub's browser upload caps a single file at 25 MB, so tasks 1 and 2 need that one download first. The README in each task folder shows the source link and how to rebuild the file.
 
 ## Running the notebooks
 
