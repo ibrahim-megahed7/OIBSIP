@@ -29,7 +29,7 @@ Take a real retail transaction dataset, inspect and clean it, explore it from se
 
 > Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33
 
-**Where the data file is.** The notebook reads `../data/online_retail.csv` from the repo root. That file is included, so nothing needs downloading.
+**Where the data file is.** The notebook reads `../data/online_retail.csv` from the repo root. That file is not in this repository: it is 48 MB and GitHub's browser upload caps a single file at 25 MB. Download it from the UCI page above, or rebuild it with the three lines below, and save it to `data/` at the repo root before running.
 
 **Rebuilding it from the original source.** Download `online_retail.zip` from the UCI page above, unzip it to get `Online Retail.xlsx`, then:
 
