@@ -24,7 +24,7 @@ git push -u origin main
 - **A personal access token** — GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → generate one with the `repo` scope, and paste it as the password when git asks.
 - **SSH** — if you already have a key on this machine.
 
-**One thing to know before you push:** `data/online_retail.csv` is 48 MB. That is under GitHub's 100 MB per-file limit, so it will push, but it will warn you above 50 MB and every future clone downloads it. If you would rather keep the repo light, delete that one file and the two notebooks will ask you to download it — the Task 1 README has the exact three lines to rebuild it. I kept it in because a reviewer being able to open the repo and press Run All is worth more than 48 MB.
+**One thing to know about `data/online_retail.csv`:** it is 48 MB and it is not in the repository, because GitHub's browser upload caps a single file at 25 MB. Both notebooks ask for it when they run, so a reviewer needs that one download first; the Task 1 README has the UCI link and the exact three lines to rebuild it.
 
 **Check after pushing:** open the repo in a browser, click into each task folder, and confirm the `.ipynb` files render with their charts and outputs visible. If a notebook shows as raw JSON, that is a rendering glitch on GitHub's side, not a broken file.
 
